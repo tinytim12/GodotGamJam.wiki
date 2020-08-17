@@ -25,8 +25,6 @@ Setting and Story
 -----------------
 
 - For the final level we could just show the foxes reunite ?
-like instead of upside / below mirror.
-
-- A left / right mirror projection so eventually they will walk towards each other. happy ending ?
-just an idea, but please discuss the main story first
+like instead of upside / below mirror, we use a left / right mirror projection. So eventually they will walk towards each other. happy ending ?
+just an idea, but please discuss the main story first.
 
