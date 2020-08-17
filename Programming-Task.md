@@ -1,12 +1,12 @@
 Programming
 ------------
 
-* level BG with parallax effect 
+* Add level BG with parallax effect 
 * add animated sprite for fox movements
 * HUD have to move with player camera
 * Dialogue engine for story
 * Camera effects like zoom-in, shake 
- 
+* Smooth scene transition 
 
 Done
 * integrate the art from @BurntRobot 
