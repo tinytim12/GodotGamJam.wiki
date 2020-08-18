@@ -7,6 +7,8 @@ Programming
 * Dialogue engine for story
 * Camera effects like zoom-in, shake 
 * Smooth scene transition 
+* Sound implementation
+* Interactable logic
 
 Done
 * integrate the art from @BurntRobot 
