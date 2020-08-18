@@ -24,26 +24,33 @@ At the beginning, the adult is more useful to solving the puzzle. As levels go o
 Setting and Story
 -----------------
 
-Level 1: The adult fox talks about how he found this cub, one day, who for some reason keeps following around. 
+Level 1: The adult fox talks about how he found this cub, one day, who for some reason keeps following around.
+ 
 Mechanics: Basic switch
 
 Level 2: The adult fox comments on how the cub cannot jump, and cannot be left alone for too long
+
 Mechanics: Platform blocks child, adult has to use switch to remove it
 
 Level 3: The adult fox is frustrated that the cub is so useless, and considers leaving it behind
+
 Mechanics: More difficult jumping puzzle that forces adult to leave the child alone for a long time
 
 Level 4: One day, the adult fox has an accident, and cannot jump as high
+
 Mechanics: The adult's jumping height decreases. the child's height increases. This doesn't have any impact on the puzzles yet, until the next level 
  
 Level 5: The adult thinks to himself that he cannot jump as high, and he can no longer solve the puzzles anymore. Unexpectedly, the child is able to 
 do so.
+
 Mechanics: The child's jumping speed is much higher, and he can solve the puzzle where the adult can't (maybe introduce the key now?)
 
 Level 6: The adult realises he has unknowingly taught the child jumping, and that the child can now do what the adult can't
+
 Mechanics: The adult now is the one who lights up when too far, not the child. You are now 'waiting' for the adult instead of the child
 
 Level 7: The adult thinks how fortunate he has to have a 'son' who doesn't abandon him
+
 Mechanics: A final puzzle to end the game.
 
 - For the final level we could just show the foxes reunite ?
