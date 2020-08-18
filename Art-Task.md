@@ -2,13 +2,15 @@ Artist Tasks
 ---------------
 To Do:
 * Background + parallax 
-* Animations 
+* Animations for father and son
+* UI
+* Complex tiles
 
 
 Done
-* Main menu and UI
-* Father and son are foxes 
-* Tiles, floating tiles 
-* Need to make: switch, key, gate.
+* Main menu
+* Still sprites for father and son
+* Basic tiles
+* 2 types of switch, key, gate.
 
  
