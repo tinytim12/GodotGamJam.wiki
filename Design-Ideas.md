@@ -1,8 +1,13 @@
-Mechanics:
-----------
+## Titile ideas:
+- The fox below
+- Fox From Down Below
+- Add your ideas...
 
-Key points:
-------------
+## Mechanics:
+
+
+## Key points:
+
 Adult can jump higher to reach switches to lower ground for child to pass through
 Child can see keys
 They both need to get past the gates to get to the exit and use the key to unlock it.
@@ -14,8 +19,8 @@ Child will automatically go to parent there is a path (i.e. it will keep moving 
 
 
 
-Additional points:
------------------
+## Additional points:
+
 The adult is in his own word and the child is in a mirror image of the world. The adult is controlled by the player and the child AI will follow the adult.
 
 At the beginning, the adult is more useful to solving the puzzle. As levels go on, adult will lose the ability to jump. The kid will be able to jump and use keys, and he will then be able to solve the puzzle better than the adult. 
@@ -59,8 +64,8 @@ just an idea, but please discuss the main story first.
 
 
 
-Level Design
-------------
+## Level Design
+
 ![](https://github.com/tinytim12/GodotGamJam/blob/dev/Design/Level_Design_01.png)
 
 ![](https://github.com/tinytim12/GodotGamJam/blob/dev/Design/Level_Design_02.png)
