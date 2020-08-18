@@ -28,3 +28,12 @@ Setting and Story
 like instead of upside / below mirror, we use a left / right mirror projection. So eventually they will walk towards each other. happy ending ?
 just an idea, but please discuss the main story first.
 
+
+
+Level Design
+------------
+![](https://github.com/tinytim12/GodotGamJam/blob/dev/Design/Level_Design_01.png)
+
+![](https://github.com/tinytim12/GodotGamJam/blob/dev/Design/Level_Design_02.png)
+
+
